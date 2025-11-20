@@ -1,0 +1,12 @@
+# Tinkoff HFT Parser Configuration Template
+# Copy this file to application.yml and set your real token
+
+token: "YOUR_SANDBOX_TOKEN_HERE"
+sandbox: true
+instrument_id: "BBG004730N88"  # Sberbank (можно использовать FIGI или UID)
+depth: 20
+duration: 30  # seconds
+
+# Performance settings
+warmup-iterations: 1000
+measurement-iterations: 10000
